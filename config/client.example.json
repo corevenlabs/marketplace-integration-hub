@@ -1,0 +1,27 @@
+{
+  "clientId": "cliente-ejemplo",
+  "mappings": [
+    {
+      "sku": "SKU-EJEMPLO",
+      "erpProductId": "123",
+      "channel": "mercadolibre",
+      "listingId": "MLC123456789",
+      "warehouseIds": ["BODEGA-EJEMPLO"],
+      "safetyStock": 2,
+      "priceListId": "1",
+      "currency": "CLP",
+      "priceMultiplier": "1",
+      "priceAdjustment": "0",
+      "roundPriceTo": 1
+    }
+  ],
+  "importableOrderStatuses": {},
+  "catalogTemplates": {},
+  "polling": {
+    "enabled": false,
+    "intervalSeconds": 900,
+    "stock": false,
+    "prices": false,
+    "orders": false
+  }
+}
